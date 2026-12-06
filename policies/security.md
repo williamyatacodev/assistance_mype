@@ -1,6 +1,7 @@
 # Política de seguridad
 
 - Nunca copiar secretos, tokens, claves privadas o datos personales a prompts, logs, commits o artefactos.
+- No leer los *.env
 - Validar autorización en el servidor; ocultar botones en frontend no es control de acceso.
 - Validar entradas en límites de confianza y usar consultas parametrizadas.
 - Aplicar mínimo privilegio y scopes estrechos a herramientas, MCP y credenciales.

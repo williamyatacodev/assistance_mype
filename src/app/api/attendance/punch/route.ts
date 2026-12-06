@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { z } from 'zod';
+import { sendOutsidePunchAlert, getAdminEmailsForCompany } from '@/lib/notifications';
 
 const punchSchema = z.object({
   type: z.enum(['entry', 'lunch_start', 'lunch_end', 'exit']),
@@ -30,7 +31,7 @@ export async function POST(request: NextRequest) {
     // Verificar que el usuario es worker y está activo
     const { data: profile, error: profileError } = await supabase
       .from('profiles')
-      .select('id, role, status, branch_id, company_id')
+      .select('id, role, status, branch_id, company_id, full_name, dni')
       .eq('id', user.id)
       .single();
 
@@ -112,10 +113,29 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ error: 'Error guardando marcación' }, { status: 500 });
     }
 
-    // TODO: Enviar notificación a Admin si isOutside (Fase 2 - webhook/email)
+    // Enviar notificación a Admin si isOutside (no bloquear marcación si falla)
     if (isOutside) {
       console.log(`⚠️ ALERTA: Usuario ${user.id} marcó ${type} FUERA DE SEDE (${Math.round(distance)}m > ${branch.radius_meters}m)`);
-      // Aquí se integraría el webhook/email en Fase 2
+      
+      try {
+        // Obtener emails de administradores de la empresa
+        const adminEmails = await getAdminEmailsForCompany(supabase, profile.company_id);
+        
+        // Enviar alerta por email
+        await sendOutsidePunchAlert({
+          workerName: profile.full_name || 'Sin nombre',
+          workerDni: profile.dni || 'Sin DNI',
+          punchType: type,
+          distanceMeters: Math.round(distance),
+          branchRadiusMeters: branch.radius_meters,
+          branchName: branch.name,
+          coordinates: { lat, lng },
+          timestamp: new Date().toISOString(),
+        }, adminEmails);
+      } catch (notificationError) {
+        // Log error but don't fail the punch - notification is best-effort
+        console.error('Error enviando notificación de fuera de sede:', notificationError);
+      }
     }
 
     return NextResponse.json({
