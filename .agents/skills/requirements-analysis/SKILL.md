@@ -5,16 +5,17 @@ description: Use when a request is ambiguous, spans multiple modules, or needs t
 
 # Requirements analysis
 
-1. Reformula el objetivo como resultado observable, sin repetir innecesariamente la petición.
-2. Identifica usuarios/actores, comportamiento esperado, restricciones, dependencias y fuera de alcance.
-3. Separa hechos confirmados, supuestos y preguntas bloqueantes.
-4. Define criterios de aceptación comprobables, incluidos errores y límites.
-5. Clasifica riesgo: datos, seguridad, compatibilidad, costo, producción.
-6. Si falta información no bloqueante, declara un supuesto conservador y sigue. Si es bloqueante, pregunta antes de cambios irreversibles.
+1. Restate the goal as an observable outcome without repeating the request unnecessarily.
+2. Identify users/actors, expected behavior, constraints, dependencies, and out of scope.
+3. Separate confirmed facts, assumptions, and blocking questions.
+4. Define testable acceptance criteria, including errors and boundaries.
+5. Classify risk: data, security, compatibility, cost, and production impact.
+6. If a non-blocking gap exists, state a conservative assumption and continue.
+   If a gap is blocking, ask before an irreversible change.
 
 ## Output
-- Objetivo
-- Alcance / fuera de alcance
-- Criterios de aceptación numerados
-- Supuestos y preguntas
-- Riesgos
+- Objective.
+- Scope and out of scope.
+- Numbered acceptance criteria.
+- Assumptions and questions.
+- Risks.

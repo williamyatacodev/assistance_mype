@@ -1,17 +1,20 @@
 ---
 name: test-strategy
-description: Use when adding behavior, fixing bugs, changing APIs/data models, or assessing whether a change is ready to merge.
+description: Use when adding behavior, fixing bugs, changing APIs or data models, or assessing whether a change is ready to merge.
 ---
 
 # Test strategy
 
-1. Mapear cada criterio de aceptación a uno o más tests.
-2. Elegir el nivel más bajo que valide el comportamiento; agregar integración/E2E cuando haya límites reales.
-3. Cubrir casos positivos, negativos, límites, permisos, fallos externos y regresiones relevantes.
-4. Reutilizar fixtures y convenciones existentes.
-5. Ejecutar primero checks rápidos; luego suite más amplia según riesgo.
-6. Registrar comando, código de salida y resultado real.
-7. Si no se ejecutó una prueba, indicar la razón; nunca inferir éxito.
+1. Map every acceptance criterion to one or more tests.
+2. Choose the lowest level that validates the behavior; add integration or E2E only for real boundaries.
+3. Cover positive, negative, boundary, permission, external-failure, and regression cases.
+4. Reuse existing fixtures and conventions.
+5. Run focused checks first, then the broader suite according to risk.
+6. Record the command, exit code, and real result.
+7. If a test was not run, state why; never infer success.
 
 ## Output
-Matriz requisito → prueba → resultado, comandos ejecutados, fallos, cobertura no probada y riesgos.
+- Requirement-to-test-to-result matrix.
+- Commands executed and real results.
+- Failures, untested areas, and remaining risks.
+- Recommendation: pass, fail, or needs more evidence.

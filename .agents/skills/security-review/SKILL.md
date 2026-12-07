@@ -5,13 +5,16 @@ description: Use for authentication, authorization, external input, data handlin
 
 # Security review
 
-1. Define activos, límites de confianza y datos sensibles afectados.
-2. Inspecciona el diff y el camino completo de los datos.
-3. Revisa autenticación, autorización del lado servidor, validación, inyección, SSRF, XSS, CSRF, secretos, logs y dependencias según aplique.
-4. Para infraestructura, revisa privilegios, exposición de red, políticas y secretos.
-5. Valida hallazgos con evidencia; no inventes vulnerabilidades.
-6. No ejecutes exploits destructivos ni accedas a sistemas externos sin autorización.
-7. Prioriza mitigaciones por severidad, probabilidad e impacto.
+1. Define assets, trust boundaries, and sensitive data affected.
+2. Inspect the diff and the complete data path.
+3. Review authentication, server-side authorization, validation, injection, SSRF, XSS, CSRF,
+   secrets, logs, and dependencies as applicable.
+4. For infrastructure, review privileges, network exposure, policies, and secrets.
+5. Validate findings with evidence; do not invent vulnerabilities.
+6. Do not run destructive exploits or access external systems without authorization.
+7. Prioritize mitigations by severity, likelihood, and impact.
 
 ## Output
-Hallazgo, severidad, evidencia, escenario de impacto, mitigación, estado de confirmación y áreas no revisadas.
+- Finding, severity, evidence, impact scenario, remediation, and confirmation status.
+- Areas not reviewed.
+- Recommendation.

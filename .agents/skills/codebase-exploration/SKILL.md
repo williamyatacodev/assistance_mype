@@ -1,17 +1,21 @@
 ---
 name: codebase-exploration
-description: Use before changing an existing repository, when architecture, conventions, commands, or ownership are not already known.
+description: Use before changing an existing repository when architecture, conventions, commands, or ownership are not already known.
 ---
 
 # Codebase exploration
 
-1. Lee instrucciones de raíz y de los directorios afectados.
-2. Revisa `git status` y no sobrescribas cambios ajenos.
-3. Localiza puntos de entrada, módulos relacionados, tests y configuración.
-4. Sigue un flujo de datos representativo desde entrada hasta persistencia/salida.
-5. Identifica versiones, gestor de paquetes, comandos reales y CI existente.
-6. Busca un patrón similar antes de crear una abstracción nueva.
-7. Registra incógnitas; consulta documentación oficial si una API/version es incierta.
+1. Read root and directory instructions.
+2. Check `git status`; do not overwrite uncommitted work.
+3. Locate entry points, related modules, tests, configuration, and CI.
+4. Trace a representative flow from input to persistence or output.
+5. Identify versions, package manager, real commands, and existing CI.
+6. Find an existing pattern before creating a new abstraction.
+7. Record unknowns; consult official documentation when an API or version is uncertain.
 
 ## Output
-Resumen de arquitectura relevante, archivos candidatos, patrones, comandos confirmados, riesgos y propuesta de alcance.
+- Relevant architecture summary.
+- Candidate files and modules.
+- Existing patterns to follow.
+- Confirmed commands.
+- Risks, unknowns, and proposed scope.

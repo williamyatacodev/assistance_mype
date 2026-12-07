@@ -1,0 +1,25 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // Seguir las instrucciones del workflow de desarrollo
+  "instructions": [
+    "workflows/development.md"
+  ],
+  // Políticas de seguridad alineadas con policies/security.md (no leer .env ni archivos de secretos)
+  "policies": [
+    {
+      "action": "tool.use",
+      "resource": "read:**/.env",
+      "effect": "deny"
+    },
+    {
+      "action": "tool.use",
+      "resource": "read:**/*.env",
+      "effect": "deny"
+    },
+    {
+      "action": "tool.use",
+      "resource": "read:**/*secret*",
+      "effect": "deny"
+    }
+  ]
+}

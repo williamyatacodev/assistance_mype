@@ -1,17 +1,22 @@
-# Política de calidad
+# Quality policy
 
 ## Checks
-Cada proyecto define comandos reales para:
-- formato y lint
-- análisis estático / typecheck
-- pruebas unitarias
-- pruebas de integración
-- E2E donde el riesgo lo justifique
-- build de producción
+Each project defines its real commands for:
+- format and lint;
+- static analysis / typecheck;
+- unit tests;
+- integration tests;
+- E2E where risk justifies it;
+- production build.
 
-## Reglas
-- Un cambio de comportamiento requiere tests nuevos o una justificación explícita de por qué no son aplicables.
-- Los tests deben validar comportamiento, no detalles internos frágiles.
-- No bajar cobertura o deshabilitar pruebas para ocultar una regresión.
-- Si no se pueden ejecutar tests, reportar la limitación y la evidencia disponible.
-- Separar defectos preexistentes de los introducidos por el cambio.
+## Rules
+- A behavior change requires new or updated tests, or an explicit justification of why tests
+  are not applicable.
+- Prefer TDD: write the failing test first, then the minimum implementation, then refactor.
+- Tests must validate behavior, not fragile internal details.
+- Do not lower coverage or disable tests to hide a regression.
+- If tests cannot run, report the limitation and the available evidence.
+- Separate pre-existing defects from defects introduced by the change.
+- Do not report a task as complete while a required check is failing or has not been run.
+
+Project-specific commands live in `PROJECT-AGENTS.md`.

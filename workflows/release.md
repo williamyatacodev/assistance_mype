@@ -1,12 +1,15 @@
 # Workflow: release
 
-1. Confirmar alcance, versión, changelog y compatibilidad.
-2. Ejecutar el pipeline completo definido por el proyecto.
-3. Revisar vulnerabilidades, secretos, licencias y configuración.
-4. Revisar migraciones, backups, rollback y feature flags.
-5. Construir artefactos reproducibles y registrar sus identificadores.
-6. Solicitar aprobación humana para producción.
-7. Desplegar por etapas si la plataforma lo permite.
-8. Verificar salud, errores y métricas tras el despliegue.
-9. Ejecutar rollback si se supera el umbral de fallo definido.
-10. Registrar resultado y acciones de seguimiento.
+1. Confirm scope, version, changelog, and compatibility.
+2. Run the full project pipeline: `npm run lint`, `npm run typecheck`, `npm test`, `npm run build`.
+3. Review vulnerabilities, secrets, licenses, and configuration.
+4. Review migrations, backups, rollback, and feature flags.
+5. Build reproducible artifacts and record their identifiers.
+6. Request explicit human approval for production.
+7. Deploy in stages when the platform allows it.
+8. Verify health, errors, and metrics after deployment.
+9. Roll back if the defined failure threshold is exceeded.
+10. Record the outcome and follow-up actions.
+
+For this project, include Supabase migration state and Vercel environment variables in the
+release checklist.

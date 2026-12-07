@@ -1,9 +1,11 @@
-# Política de operaciones
+# Operations policy
 
-- No desplegar en producción ni ejecutar migraciones destructivas sin aprobación humana explícita.
-- Antes de una migración: documentar impacto, backup/restore, compatibilidad y rollback.
-- Los pipelines deben usar credenciales efímeras o de alcance mínimo cuando sea posible.
-- No registrar tokens ni payloads sensibles en logs.
-- Para cambios de infraestructura, inspeccionar el plan antes de aplicar.
-- Cada despliegue debe tener criterio de salud, estrategia de rollback y responsable.
-- Las acciones que generan costo externo o modifican datos deben ser confirmadas por una persona autorizada.
+- Do not deploy to production or run destructive migrations without explicit human approval.
+- Before a migration, document impact, backup/restore, compatibility, and rollback.
+- Pipelines must use ephemeral or least-privilege credentials whenever possible.
+- Do not log tokens, secrets, or sensitive payloads.
+- For infrastructure changes, inspect the plan and blast radius before applying.
+- Every deployment needs a health criterion, a rollback strategy, and an accountable owner.
+- Actions that incur external cost or modify data require confirmation from an authorized person.
+
+Project-specific commands and constraints live in `PROJECT-AGENTS.md`.

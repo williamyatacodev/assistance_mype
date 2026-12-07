@@ -1,16 +1,19 @@
 ---
 name: release-readiness
-description: Use before merge/release/deployment, especially for schema changes, infrastructure changes, or production-impacting features.
+description: Use before merge, release, or deployment, especially for schema changes, infrastructure changes, or production-impacting features.
 ---
 
 # Release readiness
 
-1. Confirma alcance y artefacto/version.
-2. Revisa resultados reales de tests, lint, typecheck, build y escáneres configurados.
-3. Revisa configuración y secretos sin imprimir sus valores.
-4. Evalúa migraciones, compatibilidad, backup, rollback y feature flags.
-5. Confirma aprobación necesaria y plan de observabilidad.
-6. No despliegues ni apliques infraestructura sin autorización explícita.
+1. Confirm scope, version, and artifact.
+2. Review real results for lint, typecheck, tests, build, and configured scanners.
+3. Review configuration and secrets without printing values.
+4. Evaluate migrations, compatibility, backup, rollback, and feature flags.
+5. Confirm required approvals and the observability plan.
+6. Do not deploy or apply infrastructure without explicit authorization.
 
 ## Output
-Checklist con estado pass/fail/not-run, evidencias, riesgos, rollback y aprobaciones pendientes.
+- Checklist with pass/fail/not-run status.
+- Evidence for each check.
+- Risks, rollback plan, and pending approvals.
+- Go/no-go recommendation.

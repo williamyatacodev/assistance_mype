@@ -5,13 +5,17 @@ description: Use when a bug, flaky test, runtime error, or unexpected behavior n
 
 # Systematic debugging
 
-1. Reproduce el problema y captura condiciones, logs relevantes y resultado esperado/actual.
-2. Reduce el caso a la menor superficie posible.
-3. Formula hipótesis diferenciadas y prueba la más probable con el menor experimento.
-4. Inspecciona cambios recientes, límites de datos, configuración y dependencias externas.
-5. Identifica causa raíz; evita cambios múltiples no relacionados.
-6. Añade prueba de regresión cuando sea viable.
-7. Repite pruebas y verifica que no se introduzcan regresiones.
+1. Reproduce the problem and capture conditions, relevant logs, and expected versus actual behavior.
+2. Reduce the case to the smallest surface possible.
+3. Form distinct hypotheses and test the most likely one with the smallest experiment.
+4. Inspect recent changes, data boundaries, configuration, and external dependencies.
+5. Identify the root cause; avoid multiple unrelated changes.
+6. Add a regression test when feasible.
+7. Rerun the relevant tests and verify no new regressions.
 
 ## Output
-Pasos de reproducción, causa raíz (o incertidumbre), evidencia, cambio, pruebas y riesgos restantes.
+- Reproduction steps.
+- Root cause or remaining uncertainty.
+- Evidence.
+- Fix and tests.
+- Remaining risks.

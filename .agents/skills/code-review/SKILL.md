@@ -5,13 +5,16 @@ description: Use to review a diff before merge, especially behavior changes, ref
 
 # Code review
 
-1. Inspecciona diff completo y contexto de llamada; no te limites al resumen del autor.
-2. Prioriza defectos funcionales, regresiones, seguridad, pérdida de datos y compatibilidad.
-3. Comprueba manejo de errores, límites, autorización, concurrencia y observabilidad.
-4. Comprueba que tests validan comportamiento y pueden detectar el defecto.
-5. No reportes preferencias de estilo como bloqueantes salvo que violen una convención establecida.
-6. Cada hallazgo debe indicar archivo/línea, escenario, impacto y corrección.
-7. Si no hay hallazgos, indica el alcance revisado y las limitaciones; no afirmes ausencia absoluta de defectos.
+1. Inspect the complete diff and call sites; do not rely on the author's summary.
+2. Prioritize functional defects, regressions, security, data loss, and compatibility.
+3. Check error handling, boundaries, authorization, concurrency, and observability.
+4. Check that tests validate behavior and can detect the defect.
+5. Do not report style preferences as blockers unless they violate an established convention.
+6. Every finding states file/line, scenario, impact, and correction.
+7. If there are no findings, state the reviewed scope and limitations.
 
 ## Output
-Hallazgos priorizados; validaciones revisadas; limitaciones; recomendación: aprobar, cambios solicitados o revisión adicional.
+- Prioritized findings.
+- Validations reviewed.
+- Limitations and unreviewed areas.
+- Recommendation: approve, request changes, or needs further review.

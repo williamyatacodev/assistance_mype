@@ -5,13 +5,17 @@ description: Use when creating or changing HTTP APIs, RPC interfaces, events, sc
 
 # API design
 
-1. Inspecciona convenciones existentes y consumidores.
-2. Define recursos/operaciones, tipos, validación, autenticación/autorización y semántica de errores.
-3. Especifica paginación, filtros, orden, idempotencia y límites si aplican.
-4. Define compatibilidad y estrategia de evolución/versionado.
-5. Considera timeouts, reintentos, rate limits y observabilidad.
-6. Añade ejemplos de request/response y pruebas de contrato.
-7. Evita exponer detalles internos o datos sensibles.
+1. Inspect existing conventions and consumers.
+2. Define resources or operations, types, validation, authentication/authorization, and error semantics.
+3. Specify pagination, filters, ordering, idempotency, and limits when applicable.
+4. Define compatibility and the evolution/versioning strategy.
+5. Consider timeouts, retries, rate limits, and observability.
+6. Add request/response examples and contract tests.
+7. Avoid exposing internal details or sensitive data.
 
 ## Output
-Contrato propuesto, errores, seguridad, compatibilidad, ejemplos y plan de pruebas.
+- Proposed contract.
+- Error model.
+- Security and authorization rules.
+- Compatibility notes.
+- Examples and test plan.
